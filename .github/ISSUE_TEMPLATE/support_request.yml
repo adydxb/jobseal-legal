@@ -1,0 +1,60 @@
+name: JobSeal support request
+description: Report a JobSeal problem without sharing confidential client or job information.
+title: "[Support] "
+labels: [support]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for contacting JobSeal Support. This issue will be public. Do not include client names, phone numbers, addresses, photos, signatures, reports, or other confidential information.
+  - type: input
+    id: app-version
+    attributes:
+      label: JobSeal version
+      placeholder: e.g. 1.0.0
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Device and iOS version
+      placeholder: e.g. iPhone 16, iOS 20.0
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - App startup or navigation
+        - Camera or photo library
+        - Job details or checklist
+        - Pricing
+        - Signature
+        - PDF generation
+        - Sharing
+        - Data deletion or privacy
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Use fictional examples and include the steps needed to reproduce the problem.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+    validations:
+      required: true
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Privacy confirmation
+      options:
+        - label: I confirm that this request contains no client information, job photographs, signatures, PDF reports, or other confidential data.
+          required: true
+

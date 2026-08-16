@@ -1,0 +1,10 @@
+{
+  "name": "JobSeal Legal & Support",
+  "short_name": "JobSeal",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f4f7fa",
+  "theme_color": "#061b42",
+  "icons": [{"src": "assets/jobseal-icon.png", "sizes": "1024x1024", "type": "image/png"}]
+}
+
